@@ -1,0 +1,16 @@
+{
+    "makefile.makefilePath": "${workspaceFolder}/Makefile",
+    "makefile.buildBeforeLaunch": true,  // automatically make before debugging
+    "makefile.launchConfigurations": [
+        {
+            "cwd": "${workspaceFolder}",
+            "binaryPath": "${workspaceFolder}/build", // specify path to create .exe
+            "binaryArgs": [],
+            "request": "launch",
+            "name": "Launch Program",
+            "type": "cppdbg",
+            "MIMode": "gdb",
+            "miDebuggerPath": "D:\\Coding\\Cpp\\msys64\\mingw64\\bin\\gdb.exe", // specify path to gdb.exe if not
+        }
+    ]
+}
